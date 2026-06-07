@@ -15,7 +15,6 @@ env/
 .venv/
 
 # Environment Variables
-.env
 
 # PyCharm
 .idea/
@@ -30,3 +29,5 @@ alembic/versions/*.py
 
 # Logs
 *.log
+config.bat
+node_modules
